@@ -1,0 +1,14 @@
+.venv/
+.pip-cache/
+.pip-tmp/
+.tools/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+DataSet/ILSVRC2012_img_val/
+DataSet/downloads/
+results/
+
+.DS_Store
